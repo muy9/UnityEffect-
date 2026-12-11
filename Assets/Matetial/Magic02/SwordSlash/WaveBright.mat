@@ -27,13 +27,13 @@ Material:
   m_ValidKeywords: []
   m_InvalidKeywords:
   - _DISSLOVEORPOWER_ON
-  - _DISSLOVEUVORPOWER_ON
   - _DISSOLVE_ON
   - _FRESNELOP_ON
   - _FRESNEL_ONEMINUS_ON
   - _MASKTEX_ON
   - _PANUV_ON
   - _SOFTPARTICLE_ON
+  - _VERTEXOFFEST_ON
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
@@ -69,9 +69,9 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Disslove:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
+        m_Texture: {fileID: 2800000, guid: d1d4c5ae9431f9f47acf51279e7885dd, type: 3}
+        m_Scale: {x: 1.34, y: 1.58}
+        m_Offset: {x: 0.36, y: -0.21}
     - _DissolveTex:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -131,7 +131,7 @@ Material:
     - _OpacityTextures:
         m_Texture: {fileID: 2800000, guid: 739ddc5f3a8819347942ff2de4ce9b9f, type: 3}
         m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: -0.16}
+        m_Offset: {x: 0, y: -0.9}
     - _ParallaxMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -162,8 +162,8 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _Textures:
         m_Texture: {fileID: 2800000, guid: 599d4362ca9da3f418546a3683ea37a3, type: 3}
-        m_Scale: {x: 1.12, y: 0.64}
-        m_Offset: {x: 0, y: 0}
+        m_Scale: {x: 0.94, y: 1}
+        m_Offset: {x: 0.01, y: -0.5}
     - _UVDis:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -173,7 +173,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _VertexT:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 529c899d0c40e794698075f4738ab561, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _VertexTex:
@@ -254,8 +254,8 @@ Material:
     - _DissU_Speed: 0
     - _DissV_Speed: 0
     - _DissloveOff: 0
-    - _DisslovePower: 0
-    - _DissloveUVorPower: 1
+    - _DisslovePower: 0.5
+    - _DissloveUVorPower: 0
     - _Disslove_niuqu: 0
     - _Dissolve: 1
     - _DissolveAmount: 0
@@ -517,7 +517,7 @@ Material:
     - _Rotator_off: 0
     - _Saturation: 1
     - _ShapeMode: 1
-    - _Smooth: 0
+    - _Smooth: 0.4
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
     - _SoftParticle: 1
@@ -654,7 +654,7 @@ Material:
     - _VSpeedNiuquniuqu: 0
     - _V_Speed: 0
     - _Value: 1
-    - _VerTexOffest: 0
+    - _VerTexOffest: 1
     - _VertexDirectionX: 0
     - _VertexDirectionY: 1
     - _VertexDirectionZ: 0
@@ -695,7 +695,7 @@ Material:
     - _mask_niuqu_power_copy: 0
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 17.148375, g: 17.148375, b: 17.148375, a: 1}
+    - _Color: {r: 77.87429, g: 77.87429, b: 77.87429, a: 1}
     - _ColorA: {r: 1, g: 1, b: 1, a: 1}
     - _ColorB: {r: 1, g: 1, b: 1, a: 1}
     - _ColorC: {r: 1, g: 1, b: 1, a: 1}
@@ -736,5 +736,5 @@ Material:
     - _SubColor: {r: 1, g: 1, b: 1, a: 1}
     - _Tiling: {r: 1, g: 1, b: 0, a: 0}
     - _VertexOffset: {r: 0.84, g: 0.87, b: 1.03, a: 0}
-    - _VertexPower: {r: 1, g: 1, b: 1, a: 0}
+    - _VertexPower: {r: 1, g: 1, b: 1, a: -0.12}
   m_BuildTextureStacks: []

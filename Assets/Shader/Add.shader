@@ -246,13 +246,19 @@ Shader "XIXI/Add_URP"
                 float2 dissScrollUV = float2(IN.uv0.x + _DissU_Speed * t, IN.uv0.y + _DissV_Speed * t);
                 half dissR = SAMPLE_TEXTURE2D(_Disslove, sampler_Disslove, TRANSFORM_TEX(dissScrollUV, _Disslove)).r;
                 
-                float dissThreshold = lerp(1.0 - IN.uv1.x, _DisslovePower, _DissloveUVorPower);
-                half dissFactor = lerp(1.0h, smoothstep(dissThreshold, dissThreshold + _Smooth, dissR), _DissloveOff);
+                //float dissThreshold = lerp(1.0 - IN.uv1.x, _DisslovePower, _DissloveUVorPower);
+                //half dissFactor = lerp(1.0h, smoothstep(dissThreshold, dissThreshold + _Smooth, dissR), _DissloveOff);
+
+                // 直接使用 Custom1.X，彻底抛弃 Disslove UV or Power 开关
+                float dissThreshold = 1.0 - IN.uv1.x; 
+                // 强制使用 0.1 的平滑度，彻底抛弃 Disslove Off 开关
+                half dissFactor = smoothstep(dissThreshold, dissThreshold + 0.1, dissR); 
 
                 // 7. 最终合成 (Additive: Blend One One)
                 half3 baseTerm = _Color.rgb * mainTex.rgb * mainAlpha * maskFactor * IN.color.rgb * IN.color.a;
                 half3 finalRGB = ramColor * baseTerm * softFactor * fresnelFactor * dissFactor;
 
+                //return half4(finalRGB, 1.0h);
                 return half4(finalRGB, 1.0h);
             }
             ENDHLSL
