@@ -103137,8 +103137,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.28341237, y: -0.01726076, z: 0.005101973, w: 0.9588293}
-  m_LocalPosition: {x: -0.10621239, y: 3.9830754, z: -3.6468444}
+  m_LocalRotation: {x: 0.38787937, y: -0.016589371, z: 0.0069825803, w: 0.9215344}
+  m_LocalPosition: {x: -0.098171964, y: 3.9657001, z: -1.9211223}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -235535,8 +235535,8 @@ ParticleSystem:
     vectorLabel0_0: X
     vector0_1:
       serializedVersion: 2
-      minMaxState: 1
-      scalar: 1
+      minMaxState: 0
+      scalar: 0
       minScalar: 0
       maxCurve:
         serializedVersion: 2
@@ -235652,29 +235652,38 @@ ParticleSystem:
     vectorLabel0_2: Z
     vector0_3:
       serializedVersion: 2
-      minMaxState: 0
-      scalar: 0
+      minMaxState: 1
+      scalar: 1
       minScalar: 0
       maxCurve:
         serializedVersion: 2
         m_Curve:
         - serializedVersion: 3
           time: 0
-          value: 0
-          inSlope: 0
-          outSlope: 0
+          value: -0.29510498
+          inSlope: 3.3999112
+          outSlope: 3.3999112
           tangentMode: 0
           weightedMode: 0
           inWeight: 0.33333334
+          outWeight: 0.2331696
+        - serializedVersion: 3
+          time: 0.274765
+          value: 0.28013122
+          inSlope: 0.4678668
+          outSlope: 0.4678668
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0.4294206
           outWeight: 0.33333334
         - serializedVersion: 3
           time: 1
-          value: 0
-          inSlope: 0
-          outSlope: 0
+          value: 0.51054084
+          inSlope: -0.077832706
+          outSlope: -0.077832706
           tangentMode: 0
           weightedMode: 0
-          inWeight: 0.33333334
+          inWeight: 0.19973338
           outWeight: 0.33333334
         m_PreInfinity: 2
         m_PostInfinity: 2

@@ -21,12 +21,19 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: WaveBright
-  m_Shader: {fileID: -6465566751694194690, guid: fa899ce009a57ea408f64ae3fe5ac817,
-    type: 3}
+  m_Shader: {fileID: 4800000, guid: 41791dc521545034f8ab26bb2b95d2f4, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
-  m_InvalidKeywords: []
+  m_InvalidKeywords:
+  - _DISSLOVEORPOWER_ON
+  - _DISSLOVEUVORPOWER_ON
+  - _DISSOLVE_ON
+  - _FRESNELOP_ON
+  - _FRESNEL_ONEMINUS_ON
+  - _MASKTEX_ON
+  - _PANUV_ON
+  - _SOFTPARTICLE_ON
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
@@ -58,6 +65,10 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Disslove:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
@@ -101,15 +112,35 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _NiuQu:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NiuQu_disslove:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NiuQu_mask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _OpacityTextures:
+        m_Texture: {fileID: 2800000, guid: 739ddc5f3a8819347942ff2de4ce9b9f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: -0.16}
     - _ParallaxMap:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _ParallaxTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RamColor:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
@@ -127,6 +158,22 @@ Material:
         m_Offset: {x: 0, y: 0}
     - _TexImg:
         m_Texture: {fileID: 2800000, guid: abdc70fe8568aba4daaff62c617611d4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Textures:
+        m_Texture: {fileID: 2800000, guid: 599d4362ca9da3f418546a3683ea37a3, type: 3}
+        m_Scale: {x: 1.12, y: 0.64}
+        m_Offset: {x: 0, y: 0}
+    - _UVDis:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _VertexOffset:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _VertexT:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _VertexTex:
@@ -147,10 +194,12 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - _: 0
     - _AlphaClip: 0
     - _AlphaClipEnable: 0
     - _AlphaPower: 1
     - _AlphaToMask: 0
+    - _AlwaysOnTop: 0
     - _AuxMaskAffectAlpha: 1
     - _AuxMaskAffectColor: 0
     - _AuxMaskAffectDissolve: 0
@@ -202,6 +251,13 @@ Material:
     - _DirectionNoiseBlend: 0.75
     - _DirectionPower: 1
     - _DirectionStrength: 0.45
+    - _DissU_Speed: 0
+    - _DissV_Speed: 0
+    - _DissloveOff: 0
+    - _DisslovePower: 0
+    - _DissloveUVorPower: 1
+    - _Disslove_niuqu: 0
+    - _Dissolve: 1
     - _DissolveAmount: 0
     - _DissolveContrast: 1.4
     - _DissolveCurveMode: 0
@@ -300,6 +356,8 @@ Material:
     - _FresnelNoiseScale: 12
     - _FresnelNoiseSpeed: 1
     - _FresnelNoiseStrength: 0
+    - _FresnelOp: 1
+    - _FresnelOpPower: 1
     - _FresnelOutlineExpand: 0
     - _FresnelPower: 3
     - _FresnelRampRotateAngle: 0
@@ -318,6 +376,8 @@ Material:
     - _FresnelSecondThickness: 0.25
     - _FresnelThickness: 0.55
     - _FresnelUseNoise: 0
+    - _Fresnel_Oneminus: 1
+    - _Fresnel_oneminus: 1
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
@@ -327,6 +387,8 @@ Material:
     - _GradientUse: 1
     - _HeatAffectMain: 1
     - _HueShift: 0
+    - _IntorCurver: 0
+    - _Intorcurve: 0
     - _InvertColor: 0
     - _Layer1End: 0.32
     - _Layer2End: 0.58
@@ -376,20 +438,29 @@ Material:
     - _MaskRotateSpeed: 0
     - _MaskRotation: 1.94
     - _MaskStrengh: 2.35
+    - _MaskTex: 1
     - _MaskUVCenterX: 0.5
     - _MaskUVCenterY: 0.5
     - _MaskUseFlow: 0
     - _MaskUsePolar: 0
     - _MaskUseRotate: 0
+    - _MaskUspeed: 0
+    - _MaskVspped: 0
     - _MaskWrapModeX: 0
     - _MaskWrapModeY: 0
+    - _Mask_U_Speed: 0
+    - _Mask_V_Speed: 0
     - _MaterialType: 0
     - _Metallic: 0
     - _ModelUVMode: 0
+    - _NQOff: 0
+    - _NiuQuPower: 0
+    - _ONQff: 0
     - _OcclusionStrength: 1
     - _Opacity: 1
     - _OutputMode: 0
     - _OverExposureClamp: 10
+    - _PanUV: 1
     - _PanelMode: 1
     - _Parallax: 0.005
     - _ParallaxAffectDissolve: 1
@@ -420,6 +491,7 @@ Material:
     - _RadialWaveSoftness: 0.08
     - _RadialWaveSpeed: 0
     - _RadialWaveWidth: 0.08
+    - _Ram_Rotator: 0
     - _RampBlendMode: 0
     - _RampContrast: 1
     - _RampFlowSpeed: 1
@@ -440,13 +512,19 @@ Material:
     - _RandomMode: 0
     - _ReceiveShadows: 1
     - _RenderQueueValue: 3000
+    - _Rotator: 0
+    - _Rotator_mask: 0
+    - _Rotator_off: 0
     - _Saturation: 1
     - _ShapeMode: 1
+    - _Smooth: 0
     - _Smoothness: 0.5
     - _SmoothnessTextureChannel: 0
+    - _SoftParticle: 1
     - _SoftParticleDistance: 1
     - _SoftParticleFade: 0.5
     - _SoftParticlesDistance: 0.7
+    - _SoftPower: 0
     - _SpecularHighlights: 1
     - _SpeedLineAffectDissolve: 0
     - _SpeedLineAffectDistort: 0
@@ -510,8 +588,13 @@ Material:
     - _SubWrapModeY: 0
     - _Surface: 0
     - _TexRotation: 0
+    - _TextureAlpha: 0
+    - _USpeed: 0
     - _UVCenterX: 0.5
     - _UVCenterY: 0.5
+    - _UVDisPower: 0
+    - _UVDiss_USpeed: 0
+    - _UVDiss_V_Speed: 0
     - _UVKaleidoscope: 0
     - _UVRadialStrength: 0
     - _UVSwirlStrength: 0
@@ -559,9 +642,19 @@ Material:
     - _UseThreeColor: 0
     - _UseUVModule: 0
     - _UseVertexModule: 0
+    - _UspeedNiuqu: 0
+    - _UspeedNiuqu_niuqu: 0
+    - _UspeedNiuqu_niuqu_mask: 0
     - _UvFlowLoop: 0
+    - _VPan_U: 0
+    - _VPan_V: 0
+    - _VSpeed: 0
+    - _VSpeedNiuqu: 0
+    - _VSpeedNiuqu_mask: 0
+    - _VSpeedNiuquniuqu: 0
     - _V_Speed: 0
     - _Value: 1
+    - _VerTexOffest: 0
     - _VertexDirectionX: 0
     - _VertexDirectionY: 1
     - _VertexDirectionZ: 0
@@ -569,6 +662,7 @@ Material:
     - _VertexFlowX: 0
     - _VertexFlowY: 0
     - _VertexMode: 0
+    - _VertexPower: 0
     - _VertexRotateAngle: 0
     - _VertexRotateSpeed: 0
     - _VertexScale: 4
@@ -594,9 +688,14 @@ Material:
     - _ZTestToggle: 1
     - _ZWrite: 0
     - _ZWriteToggle: 0
+    - _disslove_niuqu_power: 0
+    - _dissloveorPower: 1
+    - _fn_v: 0.5048544
+    - _mask_niuqu_copy: 0
+    - _mask_niuqu_power_copy: 0
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
-    - _Color: {r: 0.66572654, g: 0.66572654, b: 0.66572654, a: 1}
+    - _Color: {r: 17.148375, g: 17.148375, b: 17.148375, a: 1}
     - _ColorA: {r: 1, g: 1, b: 1, a: 1}
     - _ColorB: {r: 1, g: 1, b: 1, a: 1}
     - _ColorC: {r: 1, g: 1, b: 1, a: 1}
@@ -637,4 +736,5 @@ Material:
     - _SubColor: {r: 1, g: 1, b: 1, a: 1}
     - _Tiling: {r: 1, g: 1, b: 0, a: 0}
     - _VertexOffset: {r: 0.84, g: 0.87, b: 1.03, a: 0}
+    - _VertexPower: {r: 1, g: 1, b: 1, a: 0}
   m_BuildTextureStacks: []
