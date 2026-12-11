@@ -1,0 +1,640 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-2893652477281964976
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 7
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: WaveBright
+  m_Shader: {fileID: -6465566751694194690, guid: fa899ce009a57ea408f64ae3fe5ac817,
+    type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AuxMaskTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DissolveTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DistortTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EdgeRampTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FlowMapTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FresnelRampTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _GradientTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 599d4362ca9da3f418546a3683ea37a3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MaskTex:
+        m_Texture: {fileID: 2800000, guid: 8161f11181ec9d84ab4134a314ea4200, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RampTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SubTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TexImg:
+        m_Texture: {fileID: 2800000, guid: abdc70fe8568aba4daaff62c617611d4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _VertexTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaClip: 0
+    - _AlphaClipEnable: 0
+    - _AlphaPower: 1
+    - _AlphaToMask: 0
+    - _AuxMaskAffectAlpha: 1
+    - _AuxMaskAffectColor: 0
+    - _AuxMaskAffectDissolve: 0
+    - _AuxMaskAffectDistort: 0
+    - _AuxMaskAffectFresnel: 0
+    - _AuxMaskChannel: 0
+    - _AuxMaskContrast: 1
+    - _AuxMaskFlowSpeed: 1
+    - _AuxMaskFlowX: 0
+    - _AuxMaskFlowY: 0
+    - _AuxMaskInvert: 0
+    - _AuxMaskPower: 1
+    - _AuxMaskRotateAngle: 0
+    - _AuxMaskRotateSpeed: 0
+    - _AuxMaskUVCenterX: 0.5
+    - _AuxMaskUVCenterY: 0.5
+    - _AuxMaskUseFlow: 0
+    - _AuxMaskUsePolar: 0
+    - _AuxMaskUseRotate: 0
+    - _AuxMaskWrapModeX: 0
+    - _AuxMaskWrapModeY: 0
+    - _BlackToAlpha: 0
+    - _BlackWhiteFlashValue: 0
+    - _Blend: 0
+    - _BlendMode: 1
+    - _BlendModeDst: 10
+    - _BlendModePreserveSpecular: 1
+    - _BlendModeSrc: 5
+    - _BumpScale: 1
+    - _CDDissolveOffsetAxis: 0
+    - _CameraFarFadeEnd: 120
+    - _CameraFarFadeStart: 100
+    - _CameraNearFadeEnd: 0
+    - _CameraNearFadeStart: 0
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _ColorContrast: 1
+    - _ColorSoftness: 0.06
+    - _ColorSplit1: 0.35
+    - _ColorSplit2: 0.68
+    - _Cull: 2
+    - _CullMode: 0
+    - _Cutoff: 0.5
+    - _DebugMode: 0
+    - _DepthIntersectionDistance: 1
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DirectionMode: 0
+    - _DirectionNoiseBlend: 0.75
+    - _DirectionPower: 1
+    - _DirectionStrength: 0.45
+    - _DissolveAmount: 0
+    - _DissolveContrast: 1.4
+    - _DissolveCurveMode: 0
+    - _DissolveCurvePower: 1
+    - _DissolveDelay: 0
+    - _DissolveDistortAffectFresnel: 0
+    - _DissolveEdgeAffectAlpha: 0
+    - _DissolveEdgeIntensity: 2.2
+    - _DissolveEdgeWidth: 0.08
+    - _DissolveEndBoost: 0
+    - _DissolveFlowSpeed: 1
+    - _DissolveFlowX: 0
+    - _DissolveFlowY: 0
+    - _DissolveHardEdge: 0
+    - _DissolveOuterEdgeIntensity: 0
+    - _DissolveOuterEdgeWidth: 0.16
+    - _DissolveRotateAngle: 0
+    - _DissolveRotateSpeed: 0
+    - _DissolveRotation: 0.64
+    - _DissolveSoftness: 0.1
+    - _DissolveStength: 0.8
+    - _DissolveUVCenterX: 0.5
+    - _DissolveUVCenterY: 0.5
+    - _DissolveUseFlow: 0
+    - _DissolveUsePolar: 0
+    - _DissolveUseRotate: 0
+    - _DissolveWrapModeX: 0
+    - _DissolveWrapModeY: 0
+    - _DistortAffectDissolve: 1
+    - _DistortAffectFresnel: 0
+    - _DistortAffectMain: 1
+    - _DistortAffectMask: 0
+    - _DistortFlowSpeed: 1
+    - _DistortFlowX: 0
+    - _DistortFlowY: 0
+    - _DistortGradientStep: 0.01
+    - _DistortRotateAngle: 0
+    - _DistortRotateSpeed: 0
+    - _DistortRotation: -1
+    - _DistortSpeed: 1.17
+    - _DistortStrength: 0.06
+    - _DistortUVCenterX: 0.5
+    - _DistortUVCenterY: 0.5
+    - _DistortUseFlow: 0
+    - _DistortUsePolar: 0
+    - _DistortUseRotate: 0
+    - _DistortWrapModeX: 0
+    - _DistortWrapModeY: 0
+    - _DoubleSided: 1
+    - _DstBlend: 1
+    - _DstBlendAlpha: 0
+    - _DstFactor: 10
+    - _EdgeAffectAlpha: 0.15
+    - _EdgeBrightness: 1.2
+    - _EdgeHeatScale: 26
+    - _EdgeHeatSpeed: 2
+    - _EdgeHeatStrength: 0.35
+    - _EdgeIntensity: 1.2
+    - _EdgeRampRotateAngle: 0
+    - _EdgeRampRotateSpeed: 0
+    - _EdgeRampStrength: 0
+    - _EdgeRampUVCenterX: 0.5
+    - _EdgeRampUVCenterY: 0.5
+    - _EdgeRampUsePolar: 0
+    - _EdgeRampUseRotate: 0
+    - _EdgeRampWrapModeX: 0
+    - _EdgeRampWrapModeY: 0
+    - _EdgeSoftness: 0.08
+    - _EdgeWidth: 0.23
+    - _EmissionIntensity: 1.78
+    - _EmmisionIntensity: 7.48
+    - _EnableDissolve: 0
+    - _EnableDistortion: 0
+    - _EnableGradient: 0
+    - _EnableMask: 0
+    - _EnableSoftParticle: 0
+    - _EnableStretch: 0
+    - _EnvironmentReflections: 1
+    - _FlowMapAffectDissolve: 1
+    - _FlowMapAffectDistort: 1
+    - _FlowMapAffectMain: 1
+    - _FlowMapAffectSub: 1
+    - _FlowMapSpeed: 1
+    - _FlowMapStrength: 0.1
+    - _FlowMapTiling: 1
+    - _FlowSpeed: 1.2
+    - _FresnelAffectAlpha: 0.45
+    - _FresnelBias: 0.02
+    - _FresnelBrightness: 1
+    - _FresnelForceHollow: 1
+    - _FresnelHideBackface: 1
+    - _FresnelHollowMin: 0
+    - _FresnelHollowPower: 1
+    - _FresnelIntensity: 1.2
+    - _FresnelInvert: 0
+    - _FresnelNoiseScale: 12
+    - _FresnelNoiseSpeed: 1
+    - _FresnelNoiseStrength: 0
+    - _FresnelOutlineExpand: 0
+    - _FresnelPower: 3
+    - _FresnelRampRotateAngle: 0
+    - _FresnelRampRotateSpeed: 0
+    - _FresnelRampStrength: 0
+    - _FresnelRampUVCenterX: 0.5
+    - _FresnelRampUVCenterY: 0.5
+    - _FresnelRampUsePolar: 0
+    - _FresnelRampUseRotate: 0
+    - _FresnelRampWrapModeX: 0
+    - _FresnelRampWrapModeY: 0
+    - _FresnelSecondAffectAlpha: 0
+    - _FresnelSecondBrightness: 1
+    - _FresnelSecondIntensity: 0
+    - _FresnelSecondPower: 2
+    - _FresnelSecondThickness: 0.25
+    - _FresnelThickness: 0.55
+    - _FresnelUseNoise: 0
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _GradientFlowX: 0
+    - _GradientFlowY: 0
+    - _GradientRotation: 9.01
+    - _GradientUse: 1
+    - _HeatAffectMain: 1
+    - _HueShift: 0
+    - _InvertColor: 0
+    - _Layer1End: 0.32
+    - _Layer2End: 0.58
+    - _Layer3Start: 0.55
+    - _LayerDissolveSoftness: 0.08
+    - _MainColorMix: 0
+    - _MainContrast: 1
+    - _MainFlipbookColumns: 4
+    - _MainFlipbookFrame: 0
+    - _MainFlipbookLoop: 1
+    - _MainFlipbookRows: 4
+    - _MainFlipbookSpeed: 12
+    - _MainFlowSpeed: 1
+    - _MainFlowX: 0
+    - _MainFlowY: 0
+    - _MainHueSplitAmount: 0
+    - _MainHueSplitAngle: 0
+    - _MainHueSplitSpeed: 0
+    - _MainPower: 1
+    - _MainRotateAngle: 0
+    - _MainRotateSpeed: 0
+    - _MainRotation: 0
+    - _MainShapeSource: 2
+    - _MainTexRotation: 0
+    - _MainUVCenterX: 0.5
+    - _MainUVCenterY: 0.5
+    - _MainUseFlipbook: 0
+    - _MainUseFlow: 0
+    - _MainUseHueSplit: 0
+    - _MainUsePolar: 0
+    - _MainUseRotate: 0
+    - _MainWrapModeX: 0
+    - _MainWrapModeY: 0
+    - _MaskAffectAlpha: 1
+    - _MaskAffectColor: 0
+    - _MaskAffectDissolve: 0
+    - _MaskAffectDistort: 0
+    - _MaskAffectFresnel: 0
+    - _MaskContrast: 1
+    - _MaskFlowSpeed: 1
+    - _MaskFlowX: 0
+    - _MaskFlowY: 0
+    - _MaskIntensity: 0.2
+    - _MaskInvert: 0
+    - _MaskPower: 1
+    - _MaskRotateAngle: 0
+    - _MaskRotateSpeed: 0
+    - _MaskRotation: 1.94
+    - _MaskStrengh: 2.35
+    - _MaskUVCenterX: 0.5
+    - _MaskUVCenterY: 0.5
+    - _MaskUseFlow: 0
+    - _MaskUsePolar: 0
+    - _MaskUseRotate: 0
+    - _MaskWrapModeX: 0
+    - _MaskWrapModeY: 0
+    - _MaterialType: 0
+    - _Metallic: 0
+    - _ModelUVMode: 0
+    - _OcclusionStrength: 1
+    - _Opacity: 1
+    - _OutputMode: 0
+    - _OverExposureClamp: 10
+    - _PanelMode: 1
+    - _Parallax: 0.005
+    - _ParallaxAffectDissolve: 1
+    - _ParallaxAffectMain: 1
+    - _ParallaxAffectMask: 0
+    - _ParallaxAffectSub: 1
+    - _ParallaxCenter: 0.5
+    - _ParallaxMode: 0
+    - _ParallaxStrength: 0.02
+    - _ParticleAlphaStrength: 1
+    - _ParticleColorAffectEdge: 0
+    - _ParticleColorAffectFresnel: 0
+    - _ParticleColorStrength: 1
+    - _PerformanceMode: 0
+    - _QuadMaskRadius: 0.72
+    - _QuadMaskScaleX: 1
+    - _QuadMaskScaleY: 1
+    - _QuadMaskSoftness: 0.08
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _RadialWaveAffectAlpha: 0
+    - _RadialWaveCenterX: 0.5
+    - _RadialWaveCenterY: 0.5
+    - _RadialWaveDistortStrength: 0
+    - _RadialWaveIntensity: 0
+    - _RadialWaveLoop: 0
+    - _RadialWaveRadius: 0.25
+    - _RadialWaveSoftness: 0.08
+    - _RadialWaveSpeed: 0
+    - _RadialWaveWidth: 0.08
+    - _RampBlendMode: 0
+    - _RampContrast: 1
+    - _RampFlowSpeed: 1
+    - _RampFlowX: 0
+    - _RampFlowY: 0
+    - _RampOffset: 0
+    - _RampRotateAngle: 0
+    - _RampRotateSpeed: 0
+    - _RampSource: 0
+    - _RampStrength: 1
+    - _RampUVCenterX: 0.5
+    - _RampUVCenterY: 0.5
+    - _RampUseFlow: 0
+    - _RampUsePolar: 0
+    - _RampUseRotate: 0
+    - _RampWrapModeX: 0
+    - _RampWrapModeY: 0
+    - _RandomMode: 0
+    - _ReceiveShadows: 1
+    - _RenderQueueValue: 3000
+    - _Saturation: 1
+    - _ShapeMode: 1
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SoftParticleDistance: 1
+    - _SoftParticleFade: 0.5
+    - _SoftParticlesDistance: 0.7
+    - _SpecularHighlights: 1
+    - _SpeedLineAffectDissolve: 0
+    - _SpeedLineAffectDistort: 0
+    - _SpeedLineAlpha: 0
+    - _SpeedLineAngleTiling: 6
+    - _SpeedLineAspectFix: 1
+    - _SpeedLineCenterClear: 0.22
+    - _SpeedLineCenterSoftness: 0.25
+    - _SpeedLineCenterX: 0.5
+    - _SpeedLineCenterY: 0.5
+    - _SpeedLineEdgeSoftness: 0.25
+    - _SpeedLineEdgeStart: 0.35
+    - _SpeedLineFlowX: 0
+    - _SpeedLineFlowY: -1
+    - _SpeedLineHoleScaleX: 1
+    - _SpeedLineHoleScaleY: 1
+    - _SpeedLineHoleShape: 0
+    - _SpeedLineIntensity: 0
+    - _SpeedLineInvert: 0
+    - _SpeedLineLength: 1.6
+    - _SpeedLineMode: 1
+    - _SpeedLineOneClickStyle: 1
+    - _SpeedLinePower: 1
+    - _SpeedLineRadialTiling: 3
+    - _SpeedLineRotate: 0
+    - _SpeedLineRotateSpeed: 0
+    - _SpeedLineSpeed: 4
+    - _SpeedLineVignette: 0.35
+    - _SrcBlend: 5
+    - _SrcBlendAlpha: 1
+    - _SrcFactor: 5
+    - _StencilComp: 8
+    - _StencilFail: 0
+    - _StencilPass: 0
+    - _StencilReadMask: 255
+    - _StencilRef: 0
+    - _StencilWriteMask: 255
+    - _StencilZFail: 0
+    - _SubBlendMode: 0
+    - _SubColorIntensity: 0
+    - _SubColorStrength: 0
+    - _SubContrast: 1
+    - _SubFlowSpeed: 1
+    - _SubFlowX: 0
+    - _SubFlowY: 0
+    - _SubHueSplitAmount: 0
+    - _SubHueSplitAngle: 0
+    - _SubHueSplitSpeed: 0
+    - _SubPower: 1
+    - _SubRemoveBlack: 0
+    - _SubRotateAngle: 0
+    - _SubRotateSpeed: 0
+    - _SubStrength: 1
+    - _SubUVCenterX: 0.5
+    - _SubUVCenterY: 0.5
+    - _SubUseFlow: 0
+    - _SubUseHueSplit: 0
+    - _SubUsePolar: 0
+    - _SubUseRotate: 0
+    - _SubWrapModeX: 0
+    - _SubWrapModeY: 0
+    - _Surface: 0
+    - _TexRotation: 0
+    - _UVCenterX: 0.5
+    - _UVCenterY: 0.5
+    - _UVKaleidoscope: 0
+    - _UVRadialStrength: 0
+    - _UVSwirlStrength: 0
+    - _UVWaveScale: 10
+    - _UVWaveSpeed: 1
+    - _UVWaveStrength: 0
+    - _U_Speed: 0
+    - _UseAlphaModule: 1
+    - _UseAuxMaskLayer: 0
+    - _UseBlackWhiteFlash: 0
+    - _UseCDDissolve: 0
+    - _UseCDDissolveOffset: 0
+    - _UseCDDistort: 0
+    - _UseCDFresnel: 0
+    - _UseCDMainOffset: 0
+    - _UseCDMaskOffset: 0
+    - _UseCDTrailDissolve: 0
+    - _UseCDVertex: 0
+    - _UseCameraDistanceFade: 0
+    - _UseColorAdjust: 0
+    - _UseDepthIntersectionFade: 0
+    - _UseDirectionDissolve: 0
+    - _UseDissolveModule: 0
+    - _UseDistortModule: 0
+    - _UseEdgeHeat: 0
+    - _UseEdgeModule: 0
+    - _UseEdgeRamp: 0
+    - _UseFlowMap: 0
+    - _UseFresnelModule: 0
+    - _UseFresnelRamp: 0
+    - _UseLayerDissolve: 0
+    - _UseMainAlpha: 1
+    - _UseMainLayer: 1
+    - _UseMaskLayer: 0
+    - _UseParallax: 0
+    - _UseParticleAlpha: 1
+    - _UseParticleColor: 1
+    - _UseRadialWave: 0
+    - _UseRampModule: 0
+    - _UseSecondFresnel: 0
+    - _UseSoftParticles: 0
+    - _UseSpeedLine: 0
+    - _UseStencil: 0
+    - _UseSubLayer: 0
+    - _UseThreeColor: 0
+    - _UseUVModule: 0
+    - _UseVertexModule: 0
+    - _UvFlowLoop: 0
+    - _V_Speed: 0
+    - _Value: 1
+    - _VertexDirectionX: 0
+    - _VertexDirectionY: 1
+    - _VertexDirectionZ: 0
+    - _VertexFlowSpeed: 1
+    - _VertexFlowX: 0
+    - _VertexFlowY: 0
+    - _VertexMode: 0
+    - _VertexRotateAngle: 0
+    - _VertexRotateSpeed: 0
+    - _VertexScale: 4
+    - _VertexSpeed: 1
+    - _VertexStrength: 0.2
+    - _VertexTexContrast: 1
+    - _VertexTexOffset: 0.5
+    - _VertexTexPower: 1
+    - _VertexUVCenterX: 0.5
+    - _VertexUVCenterY: 0.5
+    - _VertexUseAnimMode: 1
+    - _VertexUseFlow: 0
+    - _VertexUsePolar: 0
+    - _VertexUseRotate: 0
+    - _VertexWrapModeX: 0
+    - _VertexWrapModeY: 0
+    - _WorkflowMode: 1
+    - _X_FLowSpeed: 0
+    - _X_MaskFLowSpeed: 0
+    - _Y_FlowSpeed: 0
+    - _Y_MaskFLowSpeed: 0
+    - _ZTestMode: 4
+    - _ZTestToggle: 1
+    - _ZWrite: 0
+    - _ZWriteToggle: 0
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 0.66572654, g: 0.66572654, b: 0.66572654, a: 1}
+    - _ColorA: {r: 1, g: 1, b: 1, a: 1}
+    - _ColorB: {r: 1, g: 1, b: 1, a: 1}
+    - _ColorC: {r: 1, g: 1, b: 1, a: 1}
+    - _DissolveEdgeColor: {r: 1, g: 0.5, b: 0, a: 1}
+    - _DissolveFlow: {r: 0, g: 0, b: 0, a: 0}
+    - _DissolveOffset: {r: 0.21, g: 0.28, b: 0, a: 0}
+    - _DissolveOuterEdgeColor: {r: 1, g: 1, b: 1, a: 1}
+    - _DissolveTiling: {r: 1.64, g: 1.45, b: 0, a: 0}
+    - _DissolveTilingOffset: {r: 1, g: 1, b: 0, a: 0}
+    - _DistortDirection: {r: 1, g: 0, b: 0, a: 0}
+    - _DistortFlow: {r: 0.2, g: 0.1, b: 0, a: 0}
+    - _DistortOffset: {r: 1, g: 0, b: 0, a: 0}
+    - _DistortTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _DistortTilingOffset: {r: 1, g: 1, b: 0, a: 0}
+    - _EdgeOnlyColor: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FlowDirection: {r: 0, g: 1, b: 0, a: 0}
+    - _FresnelColor: {r: 1, g: 1, b: 1, a: 1}
+    - _FresnelSecondColor: {r: 1, g: 1, b: 1, a: 1}
+    - _GradientFlow: {r: 0, g: 0, b: 0, a: 0}
+    - _GradientOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _GradientTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _GradientTilingOffset: {r: 1, g: 1, b: 0, a: 0}
+    - _MainFlow: {r: 0, g: 0, b: 0, a: 0}
+    - _MainTexOffset: {r: 0, g: -0.95, b: 0, a: 0}
+    - _MainTexTiling: {r: 0.89, g: 1, b: 0, a: 0}
+    - _MainTilingOffset: {r: 1.13, g: 1, b: 0.05, a: -0.07}
+    - _MaskFlow: {r: 0, g: 0, b: 0, a: 0}
+    - _MaskOffset: {r: 0, g: 0, b: 0, a: 0}
+    - _MaskTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _MaskTilingOffset: {r: 1, g: 1, b: 0, a: 0}
+    - _Offset: {r: 0, g: 0, b: 0, a: 0}
+    - _RadialWaveColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SingleColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _SpeedLineColor: {r: 1, g: 1, b: 1, a: 1}
+    - _StretchScale: {r: 1, g: 1, b: 1, a: 0}
+    - _SubColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Tiling: {r: 1, g: 1, b: 0, a: 0}
+    - _VertexOffset: {r: 0.84, g: 0.87, b: 1.03, a: 0}
+  m_BuildTextureStacks: []
